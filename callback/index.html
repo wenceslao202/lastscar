@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Last Scar - Login</title></head>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px">
+<h1>Login complete</h1>
+<p>Copy this code and paste it in the Last Scar tool on your computer:</p>
+<pre id="c" style="white-space:pre-wrap;word-break:break-all;background:#eee;padding:12px"></pre>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('c').textContent=p.get('code')||p.get('error_description')||'No code found.';
+</script>
+</body></html>
